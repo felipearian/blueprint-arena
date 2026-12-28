@@ -4,6 +4,12 @@ Practice system design interviews by drawing an architecture, sending traffic th
 
 ![A news feed design under a traffic surge: the app server is overloaded and errors reach 38%](docs/images/failure.png)
 
+## See it run
+
+The sample news feed design under a traffic surge. At 8.5× traffic the single app server tier turns red and errors climb to 80%. Adding cache, database and app server replicas while the simulation runs brings errors down to 19%, and the live chart shows served traffic catching up.
+
+![Traffic surge, then scaling the design while it runs](docs/images/gifs/traffic-surge.gif)
+
 ## What it does
 
 - **Draw** on a canvas with 45 components, from load balancers and queues to geo indexes.
